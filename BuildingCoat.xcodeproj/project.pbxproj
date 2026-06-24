@@ -7,18 +7,52 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3A3826BD2FE6D55900AB274E /* BuildingCoatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3826BC2FE6D55900AB274E /* BuildingCoatApp.swift */; };
-		3A3826BF2FE6D55900AB274E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3826BE2FE6D55900AB274E /* ContentView.swift */; };
 		3A3826C12FE6D55A00AB274E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A3826C02FE6D55A00AB274E /* Assets.xcassets */; };
 		3A3826C42FE6D55A00AB274E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A3826C32FE6D55A00AB274E /* Preview Assets.xcassets */; };
+		BB00000000000000000001 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001 /* AppStore.swift */; };
+		BB00000000000000000002 /* BeadsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002 /* BeadsTab.swift */; };
+		BB00000000000000000003 /* BuildingCoatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000003 /* BuildingCoatApp.swift */; };
+		BB00000000000000000004 /* CoatsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000004 /* CoatsTab.swift */; };
+		BB00000000000000000005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000005 /* ContentView.swift */; };
+		BB00000000000000000006 /* Illustrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000006 /* Illustrations.swift */; };
+		BB00000000000000000007 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000007 /* ImagePicker.swift */; };
+		BB00000000000000000008 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000008 /* Models.swift */; };
+		BB00000000000000000009 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000009 /* NotificationManager.swift */; };
+		BB0000000000000000000A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000A /* OnboardingView.swift */; };
+		BB0000000000000000000B /* ReportsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000B /* ReportsTab.swift */; };
+		BB0000000000000000000C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000C /* SettingsView.swift */; };
+		BB0000000000000000000D /* SharedScreenComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000D /* SharedScreenComponents.swift */; };
+		BB0000000000000000000E /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000E /* ShareSheet.swift */; };
+		BB0000000000000000000F /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000F /* SplashView.swift */; };
+		BB00000000000000000010 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000010 /* Theme.swift */; };
+		BB00000000000000000011 /* WallsTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000011 /* WallsTab.swift */; };
+		BB00000000000000000012 /* WeatherTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000012 /* WeatherTab.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		3A3826B92FE6D55900AB274E /* BuildingCoat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BuildingCoat.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A3826BC2FE6D55900AB274E /* BuildingCoatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildingCoatApp.swift; sourceTree = "<group>"; };
-		3A3826BE2FE6D55900AB274E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3A3826C02FE6D55A00AB274E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3A3826C32FE6D55A00AB274E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3A3826CA2FE6D56400AB274E /* BuildingCoat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BuildingCoat.entitlements; sourceTree = "<group>"; };
+		3A3826CB2FE6D56700AB274E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AA00000000000000000001 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		AA00000000000000000002 /* BeadsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeadsTab.swift; sourceTree = "<group>"; };
+		AA00000000000000000003 /* BuildingCoatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildingCoatApp.swift; sourceTree = "<group>"; };
+		AA00000000000000000004 /* CoatsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoatsTab.swift; sourceTree = "<group>"; };
+		AA00000000000000000005 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA00000000000000000006 /* Illustrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Illustrations.swift; sourceTree = "<group>"; };
+		AA00000000000000000007 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		AA00000000000000000008 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AA00000000000000000009 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		AA0000000000000000000A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000B /* ReportsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsTab.swift; sourceTree = "<group>"; };
+		AA0000000000000000000C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000D /* SharedScreenComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedScreenComponents.swift; sourceTree = "<group>"; };
+		AA0000000000000000000E /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		AA0000000000000000000F /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		AA00000000000000000010 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA00000000000000000011 /* WallsTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallsTab.swift; sourceTree = "<group>"; };
+		AA00000000000000000012 /* WeatherTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherTab.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +85,26 @@
 		3A3826BB2FE6D55900AB274E /* BuildingCoat */ = {
 			isa = PBXGroup;
 			children = (
-				3A3826BC2FE6D55900AB274E /* BuildingCoatApp.swift */,
-				3A3826BE2FE6D55900AB274E /* ContentView.swift */,
+				AA00000000000000000003 /* BuildingCoatApp.swift */,
+				AA00000000000000000005 /* ContentView.swift */,
+				AA00000000000000000008 /* Models.swift */,
+				AA00000000000000000001 /* AppStore.swift */,
+				AA00000000000000000010 /* Theme.swift */,
+				AA00000000000000000006 /* Illustrations.swift */,
+				AA0000000000000000000D /* SharedScreenComponents.swift */,
+				AA00000000000000000007 /* ImagePicker.swift */,
+				AA0000000000000000000E /* ShareSheet.swift */,
+				AA00000000000000000009 /* NotificationManager.swift */,
+				AA0000000000000000000F /* SplashView.swift */,
+				AA0000000000000000000A /* OnboardingView.swift */,
+				AA00000000000000000011 /* WallsTab.swift */,
+				AA00000000000000000004 /* CoatsTab.swift */,
+				AA00000000000000000002 /* BeadsTab.swift */,
+				AA00000000000000000012 /* WeatherTab.swift */,
+				AA0000000000000000000B /* ReportsTab.swift */,
+				AA0000000000000000000C /* SettingsView.swift */,
+				3A3826CB2FE6D56700AB274E /* Info.plist */,
+				3A3826CA2FE6D56400AB274E /* BuildingCoat.entitlements */,
 				3A3826C02FE6D55A00AB274E /* Assets.xcassets */,
 				3A3826C22FE6D55A00AB274E /* Preview Content */,
 			);
@@ -137,8 +189,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A3826BF2FE6D55900AB274E /* ContentView.swift in Sources */,
-				3A3826BD2FE6D55900AB274E /* BuildingCoatApp.swift in Sources */,
+				BB00000000000000000003 /* BuildingCoatApp.swift in Sources */,
+				BB00000000000000000005 /* ContentView.swift in Sources */,
+				BB00000000000000000008 /* Models.swift in Sources */,
+				BB00000000000000000001 /* AppStore.swift in Sources */,
+				BB00000000000000000010 /* Theme.swift in Sources */,
+				BB00000000000000000006 /* Illustrations.swift in Sources */,
+				BB0000000000000000000D /* SharedScreenComponents.swift in Sources */,
+				BB00000000000000000007 /* ImagePicker.swift in Sources */,
+				BB0000000000000000000E /* ShareSheet.swift in Sources */,
+				BB00000000000000000009 /* NotificationManager.swift in Sources */,
+				BB0000000000000000000F /* SplashView.swift in Sources */,
+				BB0000000000000000000A /* OnboardingView.swift in Sources */,
+				BB00000000000000000011 /* WallsTab.swift in Sources */,
+				BB00000000000000000004 /* CoatsTab.swift in Sources */,
+				BB00000000000000000002 /* BeadsTab.swift in Sources */,
+				BB00000000000000000012 /* WeatherTab.swift in Sources */,
+				BB0000000000000000000B /* ReportsTab.swift in Sources */,
+				BB0000000000000000000C /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -195,7 +263,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -249,7 +317,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -264,11 +332,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BuildingCoat/BuildingCoat.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BuildingCoat/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BuildingCoat/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Add photos of the facade and mark problem zones.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -292,11 +364,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BuildingCoat/BuildingCoat.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"BuildingCoat/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BuildingCoat/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Add photos of the facade and mark problem zones.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
